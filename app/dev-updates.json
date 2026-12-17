@@ -1,7 +1,38 @@
 {
-  "contentVersion": 5,
+  "contentVersion": 6,
+  "minVersionCode": 0,
   "updatesUrl": "https://getlockifyapp.com/updates",
   "updates": [
+    {
+      "id": "lifetime-holiday-price-2026",
+      "date": "Dec 2026",
+      "badge": "Premium",
+      "icon": "announcement",
+      "title": "Premium Lifetime Costs Less in 48 Countries",
+      "body": "In some countries it's a holiday price until January 3, in others the new price stays. Open Premium in the menu to see the price where you live. You pay once and Premium is yours for good. Already have Premium? Nothing changes for you, and thank you for your support.",
+      "i18n": {
+        "es": {
+          "title": "Premium De por Vida cuesta menos en 48 países",
+          "body": "En algunos países es un precio navideño hasta el 3 de enero; en otros, el nuevo precio se queda. Abre Premium en el menú para ver el precio en tu país. Pagas una sola vez y Premium es tuyo para siempre. ¿Ya tienes Premium? Para ti no cambia nada, y gracias por tu apoyo."
+        },
+        "de": {
+          "title": "Premium Lebenslang kostet in 48 Ländern weniger",
+          "body": "In manchen Ländern ist es ein Weihnachtspreis bis zum 3. Januar, in anderen bleibt der neue Preis. Öffne Premium im Menü, um den Preis in deinem Land zu sehen. Du zahlst einmal und behältst Premium für immer. Du hast schon Premium? Dann ändert sich für dich nichts – danke für deine Unterstützung."
+        },
+        "tr": {
+          "title": "Premium Ömür Boyu 48 Ülkede Daha Uygun",
+          "body": "Bazı ülkelerde 3 Ocak'a kadar geçerli bir yılbaşı fiyatı, bazılarında ise yeni fiyat kalıcı. Ülkenizdeki fiyatı görmek için menüden Premium'u açın. Bir kez ödersiniz, Premium hep sizin olur. Zaten Premium kullanıyorsanız sizin için hiçbir şey değişmiyor; desteğiniz için teşekkürler."
+        },
+        "vi": {
+          "title": "Premium Trọn đời giảm giá tại 48 quốc gia",
+          "body": "Ở một số quốc gia, đây là giá mùa lễ đến hết ngày 3 tháng 1; ở những nơi khác, giá mới được giữ nguyên. Mở Premium trong menu để xem giá tại nơi bạn sống. Bạn chỉ trả một lần và dùng Premium mãi mãi. Đã có Premium? Không có gì thay đổi với bạn, và cảm ơn bạn đã ủng hộ."
+        },
+        "pt-BR": {
+          "title": "Premium Vitalício custa menos em 48 países",
+          "body": "Em alguns países é um preço de fim de ano até 3 de janeiro; em outros, o novo preço veio para ficar. Abra Premium no menu para ver o preço no seu país. Você paga uma vez e o Premium é seu para sempre. Já tem o Premium? Nada muda para você, e obrigado pelo apoio."
+        }
+      }
+    },
     {
       "id": "calendar-disguise-live",
       "date": "Nov 2026",
