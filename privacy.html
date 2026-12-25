@@ -309,7 +309,7 @@
 <div class="page-header">
   <span class="mono-tag">Legal</span>
   <h1>Privacy Policy</h1>
-  <span class="effective-date">Effective date: 30 August 2026</span>
+  <span class="effective-date">Effective date: 26 December 2026</span>
 </div>
 
 <!-- CONTENT -->
@@ -330,9 +330,9 @@
     <p>When you import files (such as images, videos, PDFs, or other documents), those files are processed and stored locally on your device inside the app's private storage. These files may contain personal or sensitive information depending on their content. Lockify does not analyze or inspect the contents of your files beyond what is required to provide vault functionality.</p>
 
     <h3>b) Authentication and Access Control</h3>
-    <p>Lockify uses the Android operating system's secure authentication mechanisms to protect access to the vault. Access always requires biometric authentication or the device's screen lock credential (such as fingerprint, face unlock, or device PIN, pattern, or password). This requirement applies in all modes of operation.</p>
-    <p>Lockify does not access, store, or process biometric data or device credentials. All biometric and device authentication is handled entirely by the Android operating system — Lockify only receives an authentication success or failure result.</p>
-    <p>If the user enables calculator stealth mode, an additional calculator-style PIN and gesture are required before the system authentication prompt is shown. This calculator PIN acts as an extra access gate and does not replace biometric or device credential authentication. It is stored locally in a secure, cryptographically derived form and is used only to determine whether to proceed to system authentication.</p>
+    <p>Opening the vault always takes a second step that you choose during setup: either your device's own biometric or screen lock (such as fingerprint, face unlock, or device PIN, pattern, or password), or a separate Vault PIN that you set in Lockify.</p>
+    <p>Lockify does not access, store, or process biometric data or device credentials. All biometric and device authentication is handled entirely by the Android operating system — Lockify only receives an authentication success or failure result. If you use a Vault PIN, it is stored locally on your device in a secure, cryptographically derived form, never as the PIN itself.</p>
+    <p>If you use Calculator mode, a calculator-style PIN is required before that second step. If you use Calendar mode, holding a secret date you choose takes its place. Neither replaces the second step. The calculator PIN is stored locally in a secure, cryptographically derived form; the secret date is stored locally in encrypted storage. Both are used only to decide whether to continue to the second step.</p>
 
     <h3>c) Optional Profile Information</h3>
     <p>You may optionally set a profile name within the app. This information is stored locally on your device and is used only for display within the app.</p>
@@ -371,17 +371,23 @@
   <!-- 4 -->
   <div class="policy-section">
     <div class="section-num">04</div>
-    <h2>Premium Security Features</h2>
-    <p>Lockify offers optional premium features for protecting and disguising the vault. These features operate entirely on your device and do not transmit data externally.</p>
+    <h2>Disguises, Hidden Apps and Premium Security Features</h2>
+    <p>Lockify offers optional features for protecting and disguising the vault and your apps. Some are free, most are part of Premium. These features operate entirely on your device and do not transmit data externally.</p>
 
     <h3>a) Disguise Mode</h3>
     <p>Disguise Mode lets you replace the app's icon and name with one of three preset alternatives (Settings, Package Installer, or Device Care). Tapping the disguised icon shows a short message you configure yourself, rather than opening the vault. The vault can only be opened while disguised via a deep link (https://getlockifyapp.com/open). Your chosen preset and message are stored locally on your device.</p>
+    <p>Lockify can also appear as a working calculator (Calculator mode) or a working calendar (Calendar mode). Events and tasks you add to the calendar are stored locally on your device only; they are not part of your vault, its backups or Cloud Sync. If you set a reminder, Lockify asks for permission to show notifications and to schedule alarms, and uses them only to remind you of your events and tasks.</p>
 
     <h3>b) Decoy Vault</h3>
     <p>Decoy Vault is a separate, alternate vault space protected by its own PIN that you set. It is stored locally on your device, independently of your main vault, and is never included in local backups or Cloud Sync.</p>
 
     <h3>c) Motion Lock</h3>
     <p>Motion Lock uses your device's built-in accelerometer to detect gestures such as a flip, shake, or snatch, and automatically locks the vault in response. Sensor readings are processed entirely on-device in real time to make this decision and are never stored or transmitted.</p>
+
+    <h3>d) Lockify's Home Screen and Hidden Apps</h3>
+    <p>Lockify includes its own home screen, which you can choose as your device's Home app. To show your apps, it reads the list of apps installed on your device, with their names and icons, through Android. It also hosts widgets from other apps that you add, and shortcuts that other apps pin to it. With Premium, you can choose apps to hide: they no longer appear on Lockify's home screen, in its folders, in its app list or in its search, and you open them from your vault.</p>
+    <p>The list of installed apps, your list of hidden apps, and your home screen layout are used and stored only on your device. They are never sent to Lockify or anyone else, and they are not included in diagnostic logs. Hidden apps stay installed and unchanged: they can still appear in Android's settings, the Play Store, the share menu, your phone's own search and recent apps, and they can still show notifications.</p>
+    <p>Searching from Lockify's home screen looks only through the apps on your device. Nothing you type there leaves your device. If you tap "Search the web", the text you typed is handed to the search app on your phone (for example Google), which handles it under its own privacy policy.</p>
   </div>
 
   <!-- 5 -->
@@ -434,6 +440,7 @@
     <h2>Data Sharing</h2>
     <p>Lockify does not share vault content with third parties, other than the encrypted upload to your own Google Drive if you explicitly enable Cloud Sync, as described in Section 07. The app does not include analytics, advertising SDKs, or tracking tools.</p>
     <p>If you choose to export a file or open it with another app, that action is performed only at your request, and data is shared directly with the app you select.</p>
+    <p>If you choose to send feedback, Lockify opens your email app with a message addressed to us. The message includes the app version, your Android version and your device model. You can choose whether to attach diagnostic logs: they contain technical error details (such as error types and internal IDs) and do not contain your file names, file contents, notes, PINs, passwords, or the names of your apps. Nothing is sent until you send the email yourself.</p>
   </div>
 
   <!-- 9 -->
@@ -444,6 +451,7 @@
     <p>Lockify connects to Google Play on launch to verify and restore any in-app purchases associated with your Google Play account, and to check for available app updates. This communication occurs between your device and Google Play infrastructure only — no vault data or personal content is involved.</p>
     <p>Lockify may also connect to its own website (getlockifyapp.com) to check for developer announcements. No vault data or personal information is transmitted during this request.</p>
     <p>If you enable Cloud Sync, Lockify also connects to Google Drive to upload and download your encrypted backup, as described in Section 07.</p>
+    <p>Lockify's home screen does not connect to the internet. Widgets you add are run by the apps that provide them, under those apps' own privacy policies.</p>
   </div>
 
   <!-- 10 -->
@@ -476,6 +484,8 @@
       <li>Raw biometric data</li>
       <li>Device screen lock credentials</li>
       <li>Decoy Vault contents, in local backups or Cloud Sync</li>
+      <li>The list of apps installed on your device, or which apps you hide</li>
+      <li>What you type into the search on Lockify's home screen</li>
     </ul>
     <p>Vault data is uploaded only if you explicitly enable Cloud Sync, and only in encrypted form, as described in Section 07.</p>
   </div>
