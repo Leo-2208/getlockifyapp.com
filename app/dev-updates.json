@@ -1,8 +1,68 @@
 {
-  "contentVersion": 6,
+  "contentVersion": 7,
   "minVersionCode": 0,
   "updatesUrl": "https://getlockifyapp.com/updates",
   "updates": [
+    {
+      "id": "lockify-3-7-0-hidden-apps",
+      "date": "Dec 2026",
+      "badge": "You Asked",
+      "icon": "feature",
+      "title": "Lockify 3.7.0 Is Here - Hidden Apps",
+      "body": "The second feature from the poll is out. Hidden Apps (Premium) keeps the apps you choose off your home screen; you open them only from your vault, under Hidden apps in the ☰ menu. To do that, Lockify now has a home screen of its own, free for everyone: pages, folders, widgets, search and a light or dark theme. Also new: forgot your Vault PIN? Set a new one in Security with your phone's own screen lock. Don't have it yet? It's on its way to you through Google Play.",
+      "i18n": {
+        "es": {
+          "title": "Lockify 3.7.0 ya está aquí - Aplicaciones ocultas",
+          "body": "Ya llegó la segunda función de la votación. Aplicaciones Ocultas (Premium) mantiene fuera de tu pantalla de inicio las aplicaciones que elijas; las abres solo desde tu bóveda, en Aplicaciones ocultas del menú ☰. Para eso, Lockify ahora tiene su propia pantalla de inicio, gratis para todos: páginas, carpetas, widgets, búsqueda y tema claro u oscuro. Además: ¿olvidaste el PIN de la bóveda? Crea uno nuevo en Seguridad con el bloqueo de pantalla de tu teléfono. ¿Aún no la tienes? Te llegará pronto por Google Play."
+        },
+        "de": {
+          "title": "Lockify 3.7.0 ist da – Ausgeblendete Apps",
+          "body": "Die zweite Funktion aus der Umfrage ist da. Ausgeblendete Apps (Premium) hält ausgewählte Apps von deinem Startbildschirm fern; du öffnest sie nur aus deinem Tresor, unter „Ausgeblendete Apps“ im ☰ Menü. Dafür hat Lockify jetzt einen eigenen Startbildschirm, für alle kostenlos: Seiten, Ordner, Widgets, Suche und helles oder dunkles Design. Außerdem neu: Tresor-PIN vergessen? Lege unter „Sicherheit“ mit der Displaysperre deines Telefons eine neue fest. Noch nicht da? Das Update kommt in Kürze über Google Play."
+        },
+        "tr": {
+          "title": "Lockify 3.7.0 Yayında - Gizli Uygulamalar",
+          "body": "Ankette seçilen ikinci özellik çıktı. Gizli Uygulamalar (Premium), seçtiğiniz uygulamaları ana ekranınızdan uzak tutar; onları yalnızca kasanızdan, ☰ menüsündeki Gizli uygulamalar bölümünden açarsınız. Bunun için Lockify'ın artık kendi ana ekranı var ve herkes için ücretsiz: sayfalar, klasörler, widget'lar, arama ve açık veya koyu tema. Ayrıca yeni: Kasa PIN'inizi mi unuttunuz? Güvenlik bölümünde telefonunuzun ekran kilidiyle yenisini belirleyin. Henüz almadınız mı? Güncelleme yakında Google Play üzerinden gelecek."
+        },
+        "vi": {
+          "title": "Lockify 3.7.0 đã ra mắt - Ứng dụng Ẩn",
+          "body": "Tính năng thứ hai từ cuộc bình chọn đã có mặt. Ứng dụng Ẩn (Premium) giữ các ứng dụng bạn chọn khỏi màn hình chính; bạn chỉ mở chúng từ kho của mình, trong mục Ứng dụng ẩn ở menu ☰. Để làm được điều đó, Lockify giờ có màn hình chính riêng, miễn phí cho mọi người: trang, thư mục, tiện ích, tìm kiếm và giao diện sáng hoặc tối. Ngoài ra: quên mã PIN Kho? Đặt mã mới trong Bảo mật bằng khóa màn hình của điện thoại. Chưa có bản cập nhật? Bản 3.7.0 sẽ sớm đến với bạn qua Google Play."
+        },
+        "pt-BR": {
+          "title": "Lockify 3.7.0 chegou - Apps Ocultos",
+          "body": "Chegou o segundo recurso da votação. Apps Ocultos (Premium) deixa os apps que você escolher fora da tela inicial; você os abre apenas pelo cofre, em Apps ocultos no menu ☰. Para isso, o Lockify agora tem uma tela inicial própria, grátis para todos: páginas, pastas, widgets, busca e tema claro ou escuro. E mais: esqueceu o PIN do Cofre? Crie um novo em Segurança com o bloqueio de tela do seu celular. Ainda não recebeu? A atualização chega em breve pelo Google Play."
+        }
+      }
+    },
+    {
+      "id": "season-greetings-2026",
+      "date": "Dec 2026",
+      "badge": "Greetings",
+      "icon": "announcement",
+      "title": "Happy Holidays from Lockify Labs",
+      "body": "Thank you for trusting Lockify with your private things this year. Every vote, review and email helped decide what got built, from Calendar Disguise to Hidden Apps. Wishing you and your loved ones a warm holiday season and a happy, safe New Year. See you in 2027!",
+      "i18n": {
+        "es": {
+          "title": "Felices fiestas de parte de Lockify Labs",
+          "body": "Gracias por confiar a Lockify tus cosas privadas este año. Cada voto, reseña y correo ayudó a decidir qué construir, desde el Disfraz de calendario hasta las Aplicaciones ocultas. Te deseo a ti y a los tuyos unas felices fiestas y un Año Nuevo feliz y seguro. ¡Nos vemos en 2027!"
+        },
+        "de": {
+          "title": "Frohe Feiertage von Lockify Labs",
+          "body": "Danke, dass du Lockify dieses Jahr deine privaten Dinge anvertraut hast. Jede Stimme, jede Bewertung und jede E-Mail hat mitbestimmt, was entstanden ist – von der Kalender-Tarnung bis zu den ausgeblendeten Apps. Ich wünsche dir und deinen Liebsten schöne Feiertage und ein glückliches, sicheres neues Jahr. Bis 2027!"
+        },
+        "tr": {
+          "title": "Lockify Labs'ten İyi Tatiller ve Mutlu Yıllar",
+          "body": "Bu yıl özel şeylerinizi Lockify'a emanet ettiğiniz için teşekkürler. Her oy, her yorum ve her e-posta, Takvim Kılığı'ndan Gizli Uygulamalar'a kadar neyin yapılacağını belirledi. Size ve sevdiklerinize huzurlu bir tatil ve mutlu, güvenli bir yeni yıl dilerim. 2027'de görüşmek üzere!"
+        },
+        "vi": {
+          "title": "Lockify Labs chúc bạn mùa lễ vui vẻ",
+          "body": "Cảm ơn bạn đã tin tưởng giao những điều riêng tư cho Lockify trong năm nay. Mỗi lượt bình chọn, đánh giá và email đều góp phần quyết định những gì được xây dựng, từ Ngụy trang lịch đến Ứng dụng ẩn. Chúc bạn và những người thân yêu một mùa lễ ấm áp và một năm mới hạnh phúc, bình an. Hẹn gặp lại vào năm 2027!"
+        },
+        "pt-BR": {
+          "title": "Boas festas da Lockify Labs",
+          "body": "Obrigado por confiar ao Lockify as suas coisas privadas este ano. Cada voto, avaliação e e-mail ajudou a decidir o que seria construído, do Disfarce de calendário aos Apps ocultos. Desejo a você e a quem você ama boas festas e um Ano Novo feliz e seguro. Até 2027!"
+        }
+      }
+    },
     {
       "id": "lifetime-holiday-price-2026",
       "date": "Dec 2026",
