@@ -1,8 +1,70 @@
 {
-  "contentVersion": 7,
+  "contentVersion": 8,
   "minVersionCode": 99,
   "updatesUrl": "https://getlockifyapp.com/updates",
   "updates": [
+    {
+      "id": "castnmirror-coming-soon",
+      "date": "Jan 2027",
+      "badge": "Lockify Labs",
+      "icon": "announcement",
+      "title": "New from Lockify Labs - CastNMirror",
+      "body": "The studio behind Lockify is making a new app. CastNMirror shows your phone's screen and sound on any TV, PC or laptop with a web browser, with nothing to install on the big screen. The first 10 minutes are free; after that, a short ad gives you 10 more. Coming soon to Google Play.",
+      "link": "https://lockifylabs.com/castnmirror/?utm_source=lockify&utm_medium=dev_updates",
+      "i18n": {
+        "es": {
+          "title": "Nuevo de Lockify Labs - CastNMirror",
+          "body": "El estudio detrás de Lockify prepara una nueva app. CastNMirror muestra la pantalla y el sonido de tu teléfono en cualquier TV, PC o portátil con navegador web, sin instalar nada en la pantalla grande. Los primeros 10 minutos son gratis; después, un anuncio corto te da 10 más. Muy pronto en Google Play."
+        },
+        "de": {
+          "title": "Neu von Lockify Labs – CastNMirror",
+          "body": "Das Studio hinter Lockify baut eine neue App. CastNMirror zeigt Bildschirm und Ton deines Handys auf jedem Fernseher, PC oder Laptop mit Webbrowser – auf dem großen Bildschirm musst du nichts installieren. Die ersten 10 Minuten sind kostenlos; danach gibt dir eine kurze Werbung 10 weitere. Bald bei Google Play."
+        },
+        "tr": {
+          "title": "Lockify Labs'ten Yeni - CastNMirror",
+          "body": "Lockify'ı yapan stüdyo yeni bir uygulama hazırlıyor. CastNMirror, telefonunuzun ekranını ve sesini web tarayıcısı olan her TV'de, bilgisayarda veya dizüstü bilgisayarda gösterir; büyük ekrana hiçbir şey yüklemeniz gerekmez. İlk 10 dakika ücretsiz; sonrasında kısa bir reklam size 10 dakika daha verir. Yakında Google Play'de."
+        },
+        "vi": {
+          "title": "Mới từ Lockify Labs - CastNMirror",
+          "body": "Studio làm ra Lockify đang chuẩn bị một ứng dụng mới. CastNMirror hiển thị màn hình và âm thanh của điện thoại lên bất kỳ TV, PC hay laptop nào có trình duyệt web, không cần cài gì trên màn hình lớn. 10 phút đầu miễn phí; sau đó, một quảng cáo ngắn cho bạn thêm 10 phút. Sắp có trên Google Play."
+        },
+        "pt-BR": {
+          "title": "Novidade da Lockify Labs - CastNMirror",
+          "body": "O estúdio por trás do Lockify está fazendo um app novo. O CastNMirror mostra a tela e o som do celular em qualquer TV, PC ou notebook com navegador, sem instalar nada na tela grande. Os primeiros 10 minutos são grátis; depois, um anúncio curto dá mais 10. Em breve no Google Play."
+        }
+      }
+    },
+    {
+      "id": "alarmission-coming-soon",
+      "date": "Jan 2027",
+      "badge": "Lockify Labs",
+      "icon": "announcement",
+      "title": "Coming Soon - Alarmission, the Alarm You Can't Sleep Through",
+      "body": "Also from Lockify Labs: a loud alarm clock for heavy sleepers. To switch it off, you do a mission: a few sums, a pattern to repeat, a good shake of the phone, or scanning a barcode you picked at bedtime. All four missions are free for good, and there's never an ad while it rings. Coming soon to Google Play.",
+      "link": "https://lockifylabs.com/alarmission/?utm_source=lockify&utm_medium=dev_updates",
+      "i18n": {
+        "es": {
+          "title": "Muy pronto - Alarmission, la alarma que no te deja seguir durmiendo",
+          "body": "También de Lockify Labs: un despertador ruidoso para quienes tienen el sueño pesado. Para apagarlo, haces una misión: unas cuentas, repetir un patrón, agitar bien el teléfono o escanear un código de barras que elegiste al acostarte. Las cuatro misiones son gratis para siempre, y nunca hay un anuncio mientras suena. Muy pronto en Google Play."
+        },
+        "de": {
+          "title": "Bald da – Alarmission, der Wecker, den du nicht verschläfst",
+          "body": "Ebenfalls von Lockify Labs: ein lauter Wecker für Tiefschläfer. Um ihn auszuschalten, erfüllst du eine Mission: ein paar Rechenaufgaben, ein Muster nachtippen, das Handy kräftig schütteln oder einen Barcode scannen, den du vor dem Schlafen ausgewählt hast. Alle vier Missionen bleiben für immer kostenlos, und während er klingelt, gibt es nie Werbung. Bald bei Google Play."
+        },
+        "tr": {
+          "title": "Yakında - Alarmission, Uyuyakalamayacağınız Alarm",
+          "body": "Yine Lockify Labs'ten: derin uyuyanlar için yüksek sesli bir çalar saat. Kapatmak için bir görev yaparsınız: birkaç işlem çözmek, bir deseni tekrarlamak, telefonu iyice sallamak ya da yatmadan önce seçtiğiniz bir barkodu taramak. Dört görevin hepsi her zaman ücretsiz ve alarm çalarken asla reklam yok. Yakında Google Play'de."
+        },
+        "vi": {
+          "title": "Sắp ra mắt - Alarmission, báo thức không thể ngủ quên",
+          "body": "Cũng từ Lockify Labs: đồng hồ báo thức thật to cho người ngủ say. Để tắt nó, bạn làm một nhiệm vụ: vài phép tính, lặp lại một hình mẫu, lắc mạnh điện thoại, hoặc quét mã vạch bạn đã chọn trước khi ngủ. Cả bốn nhiệm vụ miễn phí mãi mãi, và không bao giờ có quảng cáo khi chuông đang reo. Sắp có trên Google Play."
+        },
+        "pt-BR": {
+          "title": "Em breve - Alarmission, o alarme que não deixa você voltar a dormir",
+          "body": "Também da Lockify Labs: um despertador alto para quem tem sono pesado. Para desligar, você cumpre uma missão: algumas contas, repetir um padrão, sacudir bem o celular ou escanear um código de barras que você escolheu antes de dormir. As quatro missões são grátis para sempre, e nunca aparece anúncio enquanto ele toca. Em breve no Google Play."
+        }
+      }
+    },
     {
       "id": "lockify-3-7-0-hidden-apps",
       "date": "Dec 2026",

@@ -4,18 +4,18 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lockify App – Free Encrypted File Vault for Android</title>
-  <meta name="description" content="Lockify hides and encrypts your photos, videos and files on Android. Free on Google Play, works offline, no analytics, with a Calculator Stealth Mode disguise." />
+  <meta name="description" content="Lockify hides and encrypts your photos, videos and files on Android, behind a working calculator or calendar, and can keep chosen apps off your home screen. Free on Google Play. No ads, no trackers, no sign-up." />
   <link rel="canonical" href="https://getlockifyapp.com/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Lockify">
   <meta property="og:title" content="Lockify App – Free Encrypted File Vault for Android">
-  <meta property="og:description" content="Hide and encrypt your photos, videos and files on Android. Works offline, no analytics, with a Calculator Stealth Mode disguise.">
+  <meta property="og:description" content="Hide and encrypt your photos, videos and files on Android, behind a working calculator or calendar. Hide apps too. No ads, no trackers, no sign-up.">
   <meta property="og:url" content="https://getlockifyapp.com/">
   <meta property="og:image" content="https://getlockifyapp.com/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@getlockify">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Lockify","url":"https://getlockifyapp.com/","image":"https://getlockifyapp.com/Lockify_Logo.png","description":"A privacy-first encrypted file vault for Android with Calculator Stealth Mode, biometric unlock, decoy vault and encrypted Google Drive backup.","applicationCategory":"UtilitiesApplication","operatingSystem":"Android","installUrl":"https://play.google.com/store/apps/details?id=com.leo.lockify","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","@id":"https://lockifylabs.com/#org","name":"Lockify Labs","url":"https://lockifylabs.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.leo.lockify","https://x.com/getlockify","https://youtube.com/@lockifyapp","https://reddit.com/u/lockifyapp"]}
+  {"@context":"https://schema.org","@type":"SoftwareApplication","name":"Lockify","url":"https://getlockifyapp.com/","image":"https://getlockifyapp.com/Lockify_Logo.png","description":"An encrypted vault for Android that hides photos, videos and files behind a working calculator or calendar, with Hidden Apps, a decoy vault, fingerprint unlock and encrypted backups.","applicationCategory":"UtilitiesApplication","operatingSystem":"Android","installUrl":"https://play.google.com/store/apps/details?id=com.leo.lockify","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","@id":"https://lockifylabs.com/#org","name":"Lockify Labs","url":"https://lockifylabs.com/"},"sameAs":["https://play.google.com/store/apps/details?id=com.leo.lockify","https://x.com/getlockify","https://youtube.com/@lockify_vault","https://reddit.com/u/lockifyapp"]}
   </script>
   <link rel="icon" type="image/png" href="Lockify_Logo.png">
   <link rel="apple-touch-icon" href="Lockify_Logo.png">
@@ -82,6 +82,18 @@
     @keyframes splashIn{to{opacity:1}}
     @keyframes splashRise{to{opacity:1;transform:none}}
     body.splash-active{overflow:hidden}
+
+    /* ── More from Lockify Labs ── */
+    .studio-more{max-width:var(--container);margin:0 auto;padding:40px 24px 80px;text-align:center}
+    .studio-more .sh{margin-bottom:32px}
+    .studio-apps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;text-align:left}
+    .studio-app{display:flex;gap:16px;align-items:flex-start;padding:22px;border:1px solid var(--border-light);border-radius:var(--radius);background:var(--bg-card);color:var(--text-2);text-decoration:none;font-size:.9rem;line-height:1.55;transition:border-color .2s,transform .15s}
+    .studio-app:hover{border-color:rgba(61,217,164,.35);transform:translateY(-2px)}
+    .studio-app img{width:56px;height:56px;border-radius:14px;flex-shrink:0}
+    .studio-app-txt strong{display:block;font-family:var(--font-display);font-size:1.05rem;color:var(--text);margin-bottom:2px}
+    .studio-app-soon{display:block;width:max-content;font-family:var(--font-mono);font-size:.6rem;letter-spacing:.07em;text-transform:uppercase;color:var(--gold);border:1px solid var(--gold-dim);border-radius:100px;padding:2px 8px;margin-bottom:6px}
+    .studio-app-live{color:var(--teal);border-color:rgba(61,217,164,.2)}
+    @media(max-width:960px){.studio-apps{grid-template-columns:1fr}}
   </style>
   <!-- Without JavaScript the splash would never leave: hide it and show the hero + nav as-is. -->
   <noscript><style>
@@ -166,8 +178,9 @@
   <ul class="nav-links">
     <li class="nav-item" style="--i:1"><a href="#features">Features</a></li>
     <li class="nav-item" style="--i:2"><a href="#stealth">Stealth Mode</a></li>
-    <li class="nav-item" style="--i:3"><a href="#faq">FAQ</a></li>
-    <li class="nav-item nav-item-cta" style="--i:4"><a href="https://play.google.com/store/apps/details?id=com.leo.lockify" class="nav-cta">Download</a></li>
+    <li class="nav-item" style="--i:3"><a href="#hidden-apps">Hidden Apps</a></li>
+    <li class="nav-item" style="--i:4"><a href="#faq">FAQ</a></li>
+    <li class="nav-item nav-item-cta" style="--i:5"><a href="https://play.google.com/store/apps/details?id=com.leo.lockify" class="nav-cta">Download</a></li>
   </ul>
 </nav>
 
@@ -183,7 +196,7 @@
         encrypted vault · android
       </div>
       <h1 class="hero-headline">Your files.<br><span class="hero-accent">Locked tight.</span><br>No exceptions.</h1>
-      <p class="hero-sub">Lockify is a private, encrypted file vault for Android. Your files stay on your device — encrypted, organized, and always accessible. No fuss.</p>
+      <p class="hero-sub">Lockify is an encrypted vault for Android. Hide photos, videos and files behind a working calculator, and keep the apps you choose off your home screen. No ads, no trackers, no sign-up.</p>
       <div class="hero-ctas">
         <a href="https://play.google.com/store/apps/details?id=com.leo.lockify" class="hero-btn-primary">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.37.21.8.22 1.17.02l13.12-7.56-2.9-2.9-11.39 10.44zM20.07 10.3L17.35 8.74l-3.24 3.24 3.24 3.24 2.74-1.58c.78-.45.78-1.89-.02-2.34zM1.01.76C.99.84.98.93.98 1.02v21.96c0 .09.01.18.03.26l12.14-11.11L1.01.76zm15.27 8.28L3.35.47C2.98.27 2.57.29 2.2.5l11.39 10.43 2.69-2.69z"/></svg>
@@ -203,7 +216,7 @@
         <a href="https://reddit.com/u/lockifyapp" class="hero-social-link" target="_blank" rel="noopener" aria-label="Lockify on Reddit">
           <svg viewBox="0 0 24 24"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg>
         </a>
-        <a href="https://youtube.com/@lockifyapp" class="hero-social-link" target="_blank" rel="noopener" aria-label="Lockify on YouTube">
+        <a href="https://youtube.com/@lockify_vault" class="hero-social-link" target="_blank" rel="noopener" aria-label="Lockify on YouTube">
           <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
         </a>
       </div>
@@ -258,22 +271,22 @@
           <div class="card-label">Calculator Stealth</div>
         </div>
 
-        <div class="screenshot-card" data-title="Biometric Auth" data-desc="Unlock with fingerprint or face unlock. Android handles all biometrics — Lockify only receives a pass or fail result.">
+        <div class="screenshot-card" data-title="PIN or Fingerprint" data-desc="Open your vault with a PIN or your fingerprint. Android checks the fingerprint — Lockify only receives a pass or fail result.">
           <div class="phone-frame">
             <div class="phone-screen">
-              <img src="design/assets/screen-biometric.png" alt="Biometric Auth" loading="lazy" />
+              <img src="design/assets/screen-biometric.png" alt="Unlock with PIN or fingerprint" loading="lazy" />
             </div>
           </div>
-          <div class="card-label">Biometric Auth</div>
+          <div class="card-label">PIN or Fingerprint</div>
         </div>
 
-        <div class="screenshot-card" data-title="Cloud Sync" data-desc="Back up your vault to your own Google Drive, encrypted on your device before it ever leaves. Only you hold the key.">
+        <div class="screenshot-card" data-title="Encrypted Backup" data-desc="Make an encrypted, password-protected backup and restore it on this phone or a new one. With Premium, back up to your own Google Drive, still encrypted.">
           <div class="phone-frame">
             <div class="phone-screen">
-              <img src="design/assets/screen-cloudsync.png" alt="Cloud Sync" loading="lazy" />
+              <img src="design/assets/screen-cloudsync.png" alt="Encrypted backup" loading="lazy" />
             </div>
           </div>
-          <div class="card-label">Cloud Sync</div>
+          <div class="card-label">Encrypted Backup</div>
         </div>
 
       </div>
@@ -331,7 +344,7 @@
     <div class="feat">
       <div class="feat-ico"><svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div>
       <h3>Encrypted Vault</h3>
-      <p>Files are encrypted before being written to storage — invisible to other apps and system file browsers, even with physical device access.</p>
+      <p>Every file is encrypted with AES-256 before it's stored, with a key that never leaves your phone. Other apps and file browsers can't read it.</p>
     </div>
     <div class="feat">
       <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg></div>
@@ -341,17 +354,37 @@
     <div class="feat">
       <div class="feat-ico"><svg viewBox="0 0 24 24"><polyline points="3 6 5 6 21 6"/><path d="M19 6l-1 14H6L5 6"/><path d="M10 11v6M14 11v6M9 6V4h6v2"/></svg></div>
       <h3>Recycle Bin</h3>
-      <p>Deleted files land in the bin first, auto-purged after 30 days. A simple safety net for accidental deletions.</p>
+      <p>Deleted files wait in the bin for 1 to 30 days — you choose how long. A simple safety net for accidental deletions.</p>
     </div>
     <div class="feat">
       <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-      <h3>Biometric Auth</h3>
-      <p>Unlock with fingerprint or face unlock. Android handles all biometrics — Lockify only receives a pass or fail result.</p>
+      <h3>PIN or Fingerprint</h3>
+      <p>Open your vault with a PIN or your fingerprint, and Lockify locks itself when you leave the app or turn off the screen.</p>
     </div>
     <div class="feat">
       <div class="feat-ico"><svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div>
       <h3>In-App File Viewer</h3>
-      <p>View images, videos, and PDFs directly inside the app. Temporary decrypted copies are cleaned up automatically after viewing.</p>
+      <p>View images, videos, and PDFs directly inside the app, or play a folder as a slideshow. Temporary decrypted copies are cleaned up automatically.</p>
+    </div>
+    <div class="feat">
+      <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg></div>
+      <h3>Private Notes</h3>
+      <p>Write notes inside the vault, encrypted like your files. Premium adds formatting, colours and highlights.</p>
+    </div>
+    <div class="feat">
+      <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg></div>
+      <h3>Encrypted Backup</h3>
+      <p>Make an encrypted, password-protected backup and restore it on this phone or a new one. With Premium, back up to your own Google Drive.</p>
+    </div>
+    <div class="feat">
+      <div class="feat-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 17.5h7M17.5 14v7" opacity=".35"/></svg></div>
+      <h3>Hidden Apps<span class="feat-premium-badge"><svg viewBox="0 0 1254 1254"><use href="#ico-crown"/></svg>Premium</span></h3>
+      <p>Keep the apps you choose off your home screen and open them only from your vault. Lockify's own home screen, free for everyone, makes it work.</p>
+    </div>
+    <div class="feat">
+      <div class="feat-ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></div>
+      <h3>Calendar Mode<span class="feat-premium-badge"><svg viewBox="0 0 1254 1254"><use href="#ico-crown"/></svg>Premium</span></h3>
+      <p>Lockify looks and works like a real calendar, with events, tasks and reminders. Only holding your secret date opens the vault.</p>
     </div>
     <div class="feat">
       <div class="feat-ico"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="12" height="12" rx="3"/><rect x="9" y="9" width="12" height="12" rx="3"/></svg></div>
@@ -368,11 +401,6 @@
       <h3>Motion Lock<span class="feat-premium-badge"><svg viewBox="0 0 1254 1254"><use href="#ico-crown"/></svg>Premium</span></h3>
       <p>Your device's motion sensors detect a flip, shake, or snatch, and lock the vault instantly. Fully on-device, nothing stored.</p>
     </div>
-    <div class="feat">
-      <div class="feat-ico"><svg viewBox="0 0 24 24"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/></svg></div>
-      <h3>Cloud Sync<span class="feat-premium-badge"><svg viewBox="0 0 1254 1254"><use href="#ico-crown"/></svg>Premium</span></h3>
-      <p>Back up your vault to your own Google Drive, encrypted on your device before it ever leaves. Only you hold the key.</p>
-    </div>
   </div>
 </section>
 
@@ -388,13 +416,25 @@
       <span class="mono-tag">Most wanted feature</span>
       <h2 class="sh">Hide in plain<br><span style="color:var(--teal)">sight.</span></h2>
       <p>Enable Calculator Stealth Mode and Lockify completely disguises itself as a working calculator on your home screen. No vault icon. No app name. Nothing out of the ordinary.</p>
-      <p>Enter your secret PIN sequence on the calculator to unlock. To everyone else — it's just a calculator app.</p>
+      <p>Type your secret code and press = twice to reach your vault. To everyone else — it's just a calculator app. Calculator Stealth Mode is free.</p>
       <div class="tag-row">
-        <span class="tg">Calculator disguise</span>
-        <span class="tg">Custom PIN gate</span>
+        <span class="tg">Working calculator</span>
+        <span class="tg">Secret code</span>
         <span class="tg">Icon replacement</span>
-        <span class="tg">Zero trace</span>
+        <span class="tg">Free</span>
       </div>
+    </div>
+  </div>
+
+  <div class="stealth-solo reveal">
+    <span class="mono-tag">Or a calendar<span class="feat-premium-badge" style="margin-left:10px;"><svg viewBox="0 0 1254 1254"><use href="#ico-crown"/></svg>Premium</span></span>
+    <h2 class="sh">Just another <span style="color:var(--teal)">calendar.</span></h2>
+    <p>Calendar Mode turns Lockify into a calendar that really works: month and schedule views, events, tasks and reminders. Pick a secret date, and holding it for five seconds opens your vault. Holding any other date does nothing.</p>
+    <p>The events and tasks you add are the cover, not part of your vault: they stay on your phone and never go into your backups. Forgot the date? Tap the calendar's title seven times, confirm it's you, and pick a new one.</p>
+    <div class="tag-row">
+      <span class="tg">Real events &amp; reminders</span>
+      <span class="tg">Secret date</span>
+      <span class="tg">Hold 5 seconds to open</span>
     </div>
   </div>
 
@@ -411,6 +451,22 @@
   </div>
 </section>
 
+<!-- Hidden Apps (3.7.0) -->
+<section class="stealth" id="hidden-apps">
+  <div class="stealth-solo reveal">
+    <span class="mono-tag">New in 3.7.0<span class="feat-premium-badge" style="margin-left:10px;"><svg viewBox="0 0 1254 1254"><use href="#ico-crown"/></svg>Premium</span></span>
+    <h2 class="sh">Hide apps, <span style="color:var(--teal)">too.</span></h2>
+    <p>Hidden Apps keeps the apps you choose off your home screen, and you open them only from your vault, under Hidden apps in the ☰ menu. Android doesn't let an app remove other apps' icons, so Lockify brings a home screen of its own: pages, folders, widgets, search and a light or dark theme. The home screen is free for everyone; hiding apps on it is Premium.</p>
+    <p>Hiding never touches the app itself: it stays installed, with all its data. Hidden apps can still show up in Android's Settings, the Play Store, your phone's own search and recent apps, and they can still send notifications, so after you hide one, Lockify opens its notification settings for you to turn them off.</p>
+    <div class="tag-row">
+      <span class="tg">Free home screen</span>
+      <span class="tg">Pages, folders, widgets</span>
+      <span class="tg">Opened from the vault</span>
+      <span class="tg">Nothing uninstalled</span>
+    </div>
+  </div>
+</section>
+
 <!-- FAQ -->
 <section class="faq" id="faq">
   <div class="faq-hd reveal">
@@ -421,21 +477,22 @@
   <div class="reveal">
     <div class="faq-item">
       <button class="faq-btn">Is Lockify free?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
-      <div class="faq-body"><p>Yes. Lockify is free to download on Google Play, and the core vault is free: encryption, biometric unlock, folders, the in-app viewer, the recycle bin and Calculator Stealth Mode. Premium adds Disguise Mode, Calendar Mode, the Decoy Vault, Motion Lock and encrypted Cloud Sync.</p></div>
+      <div class="faq-body"><p>Yes. Lockify is free to download on Google Play, with no ads, and the core vault is free: encryption, PIN or fingerprint unlock, folders, the in-app viewer, notes, encrypted local backup, the recycle bin, Calculator Stealth Mode and Lockify's home screen. Premium adds Hidden Apps, Calendar Mode, Disguise Mode, the Decoy Vault, Motion Lock, Google Drive backup, note formatting and slideshow options. Premium is a one-time Lifetime or 3-year purchase, or a monthly plan.</p></div>
     </div>
     <div class="faq-item">
       <button class="faq-btn">Is Lockify safe?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
-      <div class="faq-body"><p>Lockify is built so your files never need to leave your phone. Files are encrypted before they are written to storage, the vault works fully offline, there are no analytics or trackers, and fingerprint or face unlock is handled by Android itself. Lockify is the Android vault app published by <a href="https://lockifylabs.com/" style="color:inherit;text-decoration:underline">Lockify Labs</a>, and it is not connected to other products that use the Lockify name.</p></div>
+      <div class="faq-body"><p>Lockify is built so your files never need to leave your phone. Every file is encrypted with AES-256 before it's stored, with a key kept in your phone's Android Keystore. There are no ads, no analytics or crash-reporting SDKs and no account to create, and your fingerprint is checked by Android itself. Lockify is the Android vault app published by <a href="https://lockifylabs.com/" style="color:inherit;text-decoration:underline">Lockify Labs</a>, and it is not connected to other products that use the Lockify name.</p></div>
     </div>
     <div class="faq-item">
       <button class="faq-btn">What happens if I forget my PIN?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
-      <div class="faq-body"><p>If you forget your calculator stealth PIN, you can verify your identity using your device's biometric authentication (fingerprint or face unlock).<br>
-        After successful biometric verification, you'll be given the option to reset your calculator PIN and set a new one.<br>
-        To protect your vault, repeated incorrect attempts may temporarily restrict access before biometric confirmation is required.</p></div>
+      <div class="faq-body"><p><strong>Calculator code:</strong> tap AC seven times in a row, confirm it's you, and set a new code.<br>
+        <strong>Calendar Mode's secret date:</strong> tap the calendar's title seven times, confirm it's you, and pick a new date.<br>
+        <strong>Vault PIN:</strong> on the PIN screen, tap "Use device biometric instead" and confirm with your phone's fingerprint or screen lock, then set a new PIN in Security.<br>
+        To protect your vault, three wrong calculator codes in a row pause entry for a short while.</p></div>
     </div>
     <div class="faq-item">
       <button class="faq-btn">Are my files truly encrypted?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
-      <div class="faq-body"><p>Yes. Files are encrypted before being written to storage. Even with physical access to device storage, vault files appear as meaningless encrypted data without proper authentication.</p></div>
+      <div class="faq-body"><p>Yes. The contents of every file and note are encrypted with AES-256 before they're written to storage, with a key that never leaves your phone. Without that key they're unreadable data, even with physical access to the storage. Backups are encrypted and protected by a password you choose.</p></div>
     </div>
     <div class="faq-item">
       <button class="faq-btn">Can I export files out of Lockify?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
@@ -443,16 +500,51 @@
     </div>
     <div class="faq-item">
       <button class="faq-btn">Does Lockify work without internet?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
-      <div class="faq-body"><p>Yes — all core vault functionality works without internet. No network connection is needed to encrypt, store, or view your files. The only optional network interaction is Google Play's in-app review prompt, handled entirely by Google Play.</p></div>
+      <div class="faq-body"><p>Yes. No connection is needed to encrypt, store or view your files, and Lockify's home screen never goes online. When you're connected, Lockify talks to Google Play (purchases, updates and reviews), checks this website for news from the developer, and, if you use it, Google Drive for your encrypted backup. None of these carries your files.</p></div>
     </div>
     <div class="faq-item">
       <button class="faq-btn">How does Calculator Stealth Mode work?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
-      <div class="faq-body"><p>When enabled, Lockify replaces its icon with a calculator icon. Opening the app shows a real, working calculator. Entering your secret PIN sequence triggers biometric authentication and opens your vault. To anyone else, it's just a calculator.</p></div>
+      <div class="faq-body"><p>When enabled, Lockify replaces its icon with a calculator icon. Opening the app shows a real, working calculator. Type your secret code and press = twice, then confirm with your second step (fingerprint or Vault PIN) to open your vault. To anyone else, it's just a calculator.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-btn">How does Hidden Apps work?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+      <div class="faq-body"><p>Set Lockify's home screen as your phone's Home app, then pick the apps to hide from the Hidden apps screen in your vault (Premium). They disappear from the home screen, its folders, its app list and its search, and open only from your vault. Nothing is uninstalled or changed, so if you switch back to your old home screen, every app is visible there again. Android's Settings, the Play Store and recent apps can still show a hidden app.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-btn">How do I move my vault to a new phone?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+      <div class="faq-body"><p>Make a backup first. Your vault's key is tied to your phone, so a backup is the only way to move it. Create an encrypted, password-protected backup in Lockify (or, with Premium, back up to your own Google Drive), then restore it on the new phone with the same password. Do the same before you reset your phone.</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-btn">Which languages does Lockify speak?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
+      <div class="faq-body"><p>English, Spanish, German, Portuguese (Brazil), Turkish and Vietnamese. Lockify follows your phone's language.</p></div>
     </div>
     <div class="faq-item">
       <button class="faq-btn">What file types can I store?<svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg></button>
       <div class="faq-body"><p>Any file you can import from your device — images, videos, PDFs, documents, and more. In-app viewing is supported for images, videos, and PDFs. Other types can be exported and opened with compatible apps.</p></div>
     </div>
+  </div>
+</section>
+
+<!-- More from Lockify Labs (cross-promo; links carry utm_source=getlockifyapp.com) -->
+<section class="studio-more reveal" id="more-apps">
+  <span class="mono-tag">More from Lockify Labs</span>
+  <h2 class="sh">New from the studio.</h2>
+  <div class="studio-apps">
+    <a class="studio-app" href="https://lockifylabs.com/castnmirror/?utm_source=getlockifyapp.com&amp;utm_medium=more_from_studio" rel="noopener">
+      <img src="design/assets/castnmirror-icon.svg" alt="" width="56" height="56" loading="lazy" />
+      <span class="studio-app-txt"><strong>CastNMirror</strong><span class="studio-app-soon">Coming soon</span>
+      Show your phone's screen and sound on any TV or computer with a web browser. Nothing to install on the big screen.</span>
+    </a>
+    <a class="studio-app" href="https://lockifylabs.com/alarmission/?utm_source=getlockifyapp.com&amp;utm_medium=more_from_studio" rel="noopener">
+      <img src="design/assets/alarmission-icon.svg" alt="" width="56" height="56" loading="lazy" />
+      <span class="studio-app-txt"><strong>Alarmission</strong><span class="studio-app-soon">Coming soon</span>
+      A loud alarm clock for heavy sleepers: you switch it off with a mission. Four missions, free for good.</span>
+    </a>
+    <a class="studio-app" href="https://play.google.com/store/apps/details?id=com.lockifylabs.neonmania&amp;referrer=utm_source%3Dgetlockifyapp.com%26utm_medium%3Dmore_from_studio" rel="noopener">
+      <img src="design/assets/neon-mania-icon.png" alt="" width="56" height="56" loading="lazy" />
+      <span class="studio-app-txt"><strong>Neon Mania</strong><span class="studio-app-soon studio-app-live">Google Play</span>
+      A calm puzzle game about light.</span>
+    </a>
   </div>
 </section>
 
@@ -473,6 +565,7 @@
   <ul class="ft-links">
     <li><a href="#features">Features</a></li>
     <li><a href="#faq">FAQ</a></li>
+    <li><a href="updates/">What's New</a></li>
     <li><a href="privacy.html">Privacy Policy</a></li>
     <li><a href="contact.html">Contact</a></li>
   </ul>
@@ -483,11 +576,11 @@
     <a href="https://reddit.com/u/lockifyapp" class="ft-social-link" target="_blank" rel="noopener" aria-label="Lockify on Reddit">
       <svg viewBox="0 0 24 24"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg>
     </a>
-    <a href="https://youtube.com/@lockifyapp" class="ft-social-link" target="_blank" rel="noopener" aria-label="Lockify on YouTube">
+    <a href="https://youtube.com/@lockify_vault" class="ft-social-link" target="_blank" rel="noopener" aria-label="Lockify on YouTube">
       <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
     </a>
   </div>
-  <span class="ft-copy">&copy; 2026 Lockify · Made by <a href="https://lockifylabs.com/" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Lockify Labs</a></span>
+  <span class="ft-copy">&copy; 2027 Lockify · Made by <a href="https://lockifylabs.com/" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Lockify Labs</a></span>
 </footer>
 
 <!-- Scroll hint arrow -->

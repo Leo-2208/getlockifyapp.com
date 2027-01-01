@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>What's New — Lockify</title>
-  <meta name="description" content="See what's new in Lockify — encrypted notes, slideshow viewer, stealth PIN reset, and more." />
+  <meta name="description" content="See what's new in Lockify: Hidden Apps and a home screen of its own, Calendar Mode, encrypted notes, and news from Lockify Labs." />
   <link rel="canonical" href="https://getlockifyapp.com/updates/" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Lockify" />
   <meta property="og:title" content="What's New — Lockify" />
-  <meta property="og:description" content="See what's new in Lockify — encrypted notes, slideshow viewer, stealth PIN reset, and more." />
+  <meta property="og:description" content="See what's new in Lockify: Hidden Apps and a home screen of its own, Calendar Mode, encrypted notes, and news from Lockify Labs." />
   <meta property="og:url" content="https://getlockifyapp.com/updates/" />
   <meta property="og:image" content="https://getlockifyapp.com/og-image.png" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -304,6 +304,33 @@
       border-color: rgba(61,217,164,0.24);
     }
 
+    /* Studio app cards: the app's own icon fills the tile */
+    .update-ico.app-ico { background: none; border: none; overflow: hidden; }
+    .update-ico.app-ico img { width: 100%; height: 100%; display: block; border-radius: 13px; }
+
+    .update-date {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.62rem;
+      color: var(--text-muted);
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      margin-left: 8px;
+    }
+
+    .updates-group {
+      font-family: 'DM Mono', monospace;
+      font-size: 0.7rem;
+      color: var(--teal);
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      margin: 36px 0 14px;
+    }
+    .updates-group:first-child { margin-top: 0; }
+
+    .update-body a { color: var(--teal); text-underline-offset: 2px; }
+
+    .badge-new.badge-soon { background: #e8c368; }
+
     .badge-new {
       display: inline-flex;
       align-items: center;
@@ -488,6 +515,7 @@
   <ul class="nav-links">
     <li><a href="../#features">Features</a></li>
     <li><a href="../#stealth">Stealth Mode</a></li>
+    <li><a href="../#hidden-apps">Hidden Apps</a></li>
     <li><a href="../#faq">FAQ</a></li>
     <li><a href="https://play.google.com/store/apps/details?id=com.leo.lockify" class="nav-cta">Download</a></li>
   </ul>
@@ -499,11 +527,122 @@
   <div class="page-header-dots"></div>
   <span class="mono-tag">What's new</span>
   <h1>Fresh from the <span class="accent">vault.</span></h1>
-  <p class="sdesc">The latest features and improvements shipping in Lockify. Built solo, shipped with care.</p>
+  <p class="sdesc">The latest features shipping in Lockify, and news from the studio that makes it.</p>
 </section>
 
 <!-- UPDATE CARDS -->
 <section class="updates-section">
+
+  <div class="updates-group">From Lockify Labs</div>
+
+  <!-- Studio: CastNMirror (same news as the in-app post castnmirror-coming-soon) -->
+  <div class="update-card reveal">
+    <div class="update-card-glow"></div>
+    <div class="update-card-header">
+      <div class="update-ico app-ico"><img src="../design/assets/castnmirror-icon.svg" alt="" /></div>
+      <div>
+        <div class="update-title">CastNMirror<span class="badge-new badge-soon">Coming soon</span></div>
+        <div class="update-subtitle">A new app from the studio behind Lockify</div>
+      </div>
+    </div>
+    <div class="update-body">
+      <p>CastNMirror shows your phone's screen and sound on any TV, PC or laptop that has a web browser. There's nothing to install on the big screen: open the link on the TV or computer, type the code from your phone, and your screen appears.</p>
+      <p>The first 10 minutes are free; after that, a short ad gives you 10 more. It's coming soon to Google Play, for Android. <a href="https://lockifylabs.com/castnmirror/?utm_source=getlockifyapp.com&amp;utm_medium=updates">See how it works</a></p>
+      <div class="feature-pills">
+        <span class="pill">Screen and sound</span>
+        <span class="pill">Any TV or computer</span>
+        <span class="pill">Nothing to install there</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Studio: Alarmission (same news as the in-app post alarmission-coming-soon) -->
+  <div class="update-card reveal">
+    <div class="update-card-glow"></div>
+    <div class="update-card-header">
+      <div class="update-ico app-ico"><img src="../design/assets/alarmission-icon.svg" alt="" /></div>
+      <div>
+        <div class="update-title">Alarmission<span class="badge-new badge-soon">Coming soon</span></div>
+        <div class="update-subtitle">The alarm you can't sleep through</div>
+      </div>
+    </div>
+    <div class="update-body">
+      <p>Alarmission is a loud alarm clock for heavy sleepers. To switch it off, you do a mission: a few sums, a pattern to repeat, a good shake of the phone, or scanning a barcode you picked at bedtime. A few minutes later it can check you're still awake.</p>
+      <p>All four missions are free for good, and there's never an ad while it rings. It's coming soon to Google Play, for Android. <a href="https://lockifylabs.com/alarmission/?utm_source=getlockifyapp.com&amp;utm_medium=updates">Meet Alarmission</a></p>
+      <div class="feature-pills">
+        <span class="pill">Maths · Memory · Shake · Barcode</span>
+        <span class="pill">"Are you awake?" check</span>
+        <span class="pill">No ad at the alarm</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="updates-group">In Lockify</div>
+
+  <!-- 3.7.0: Hidden Apps and the home screen -->
+  <div class="update-card reveal">
+    <div class="update-card-glow"></div>
+    <div class="update-card-header">
+      <div class="update-ico">
+        <svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><path d="M14 17.5h7M17.5 14v7" opacity=".35"/></svg>
+      </div>
+      <div>
+        <div class="update-title">Hidden Apps<span class="badge-new">New</span><span class="update-date">3.7.0 · Dec 2026</span></div>
+        <div class="update-subtitle">The second feature you voted for</div>
+      </div>
+    </div>
+    <div class="update-body">
+      <p>Hidden Apps keeps the apps you choose off your home screen; you open them only from your vault, under Hidden apps in the ☰ menu. Android doesn't let an app remove other apps' icons, so Lockify now has a home screen of its own, free for everyone: pages, folders, widgets, search and a light or dark theme. Set it as your Home app and hide what you like.</p>
+      <p>Hidden apps stay installed, with all their data. Android's Settings, the Play Store and recent apps can still show them, and after you hide one, Lockify opens its notification settings so you can turn its notifications off.</p>
+      <div class="feature-pills">
+        <span class="pill">Home screen — free</span>
+        <span class="pill">Pages, folders, widgets, search</span>
+        <span class="pill">Light or dark</span>
+        <span class="pill pill-premium">Hide apps — Premium</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3.7.0: Forgotten Vault PIN -->
+  <div class="update-card reveal">
+    <div class="update-card-glow"></div>
+    <div class="update-card-header">
+      <div class="update-ico">
+        <svg viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M10.85 12.15 19 4M18 5l2 2M15 8l2 2"/></svg>
+      </div>
+      <div>
+        <div class="update-title">Forgot Your Vault PIN?<span class="update-date">3.7.0 · Dec 2026</span></div>
+        <div class="update-subtitle">Your phone's own lock gets you back in</div>
+      </div>
+    </div>
+    <div class="update-body">
+      <p>If you forget your Vault PIN, tap "Use device biometric instead" on the PIN screen and confirm with your phone's fingerprint or screen lock. Then set a new PIN in Security. 3.7.0 also fixes crashes with photos, PDFs, imports and large vaults.</p>
+    </div>
+  </div>
+
+  <!-- 3.5.0: Calendar Mode -->
+  <div class="update-card reveal">
+    <div class="update-card-glow"></div>
+    <div class="update-card-header">
+      <div class="update-ico">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+      </div>
+      <div>
+        <div class="update-title">Calendar Mode<span class="update-date">Nov 2026</span></div>
+        <div class="update-subtitle">You voted, it's here</div>
+      </div>
+    </div>
+    <div class="update-body">
+      <p>Lockify can look and work like a real calendar app: month and schedule views, events, tasks and reminders. Pick a secret date, and holding it for five seconds opens your vault. Holding any other date does nothing.</p>
+      <p>The calendar's own events and tasks stay on your phone and are never part of your vault or its backups. Forgot the date? Tap the calendar's title seven times, confirm it's you, and pick a new one.</p>
+      <div class="feature-pills">
+        <span class="pill">Working calendar</span>
+        <span class="pill">Secret date</span>
+        <span class="pill">Reminders</span>
+        <span class="pill pill-premium">Calendar Mode — Premium</span>
+      </div>
+    </div>
+  </div>
 
   <!-- 1. Encrypted Notes -->
   <div class="update-card reveal">
@@ -513,19 +652,17 @@
         <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
       </div>
       <div>
-        <div class="update-title">Encrypted Notes<span class="badge-new">New</span></div>
+        <div class="update-title">Encrypted Notes</div>
         <div class="update-subtitle">Write privately, format freely</div>
       </div>
     </div>
     <div class="update-body">
-      <p>A full note editor lives inside the vault now. Write, format, and organize your thoughts — all encrypted at rest, just like your files. Rich text formatting with bold, italic, underline, strikethrough, text colors, and highlights. Every note stays on your device, encrypted and invisible to anything outside Lockify.</p>
-      <p>Premium unlocks unlimited notes with the complete formatting toolbar. Free users get up to three notes with essential editing.</p>
+      <p>A note editor lives inside the vault. Write and organize your thoughts, encrypted on your phone just like your files.</p>
+      <p>Writing notes is free. Premium adds the formatting toolbar: bold, italic, underline, strikethrough, text colours and highlights.</p>
       <div class="feature-pills">
-        <span class="pill">Rich formatting</span>
-        <span class="pill">Encrypted at rest</span>
-        <span class="pill">Offline-first</span>
-        <span class="pill pill-premium">Unlimited notes — Premium</span>
-        <span class="pill pill-premium">Full toolbar — Premium</span>
+        <span class="pill">Encrypted on your phone</span>
+        <span class="pill">Free to write</span>
+        <span class="pill pill-premium">Formatting &amp; colours — Premium</span>
       </div>
     </div>
   </div>
@@ -538,7 +675,7 @@
         <svg viewBox="0 0 24 24"><polygon points="5 3 19 12 5 21 5 3"/></svg>
       </div>
       <div>
-        <div class="update-title">Slideshow Viewer<span class="badge-new">New</span></div>
+        <div class="update-title">Slideshow Viewer</div>
         <div class="update-subtitle">Your gallery, your stage</div>
       </div>
     </div>
@@ -563,12 +700,12 @@
         <svg viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
       </div>
       <div>
-        <div class="update-title">About the Dev<span class="badge-new">New</span></div>
+        <div class="update-title">About the Dev</div>
         <div class="update-subtitle">Behind the lock</div>
       </div>
     </div>
     <div class="update-body">
-      <p>A dedicated space to stay in the loop. See what's being worked on, what just shipped, and what's coming next — delivered straight to the app. Lockify is built by a solo developer, and this section keeps that connection transparent.</p>
+      <p>A dedicated space to stay in the loop. See what's being worked on, what just shipped, and what's coming next — delivered straight to the app. Lockify is made by Lockify Labs, a small independent studio, and this section keeps that connection open.</p>
       <p>You can also support development directly through optional one-time contributions if Lockify has earned a spot on your device.</p>
       <div class="feature-pills">
         <span class="pill">Dev updates feed</span>
@@ -591,7 +728,7 @@
       </div>
     </div>
     <div class="update-body">
-      <p>Forgot your Calculator Stealth Mode PIN? There's now a discreet way to reset it without leaving the calculator. Tap the AC button seven times in a row to trigger biometric verification — once confirmed, you can set a new PIN immediately.</p>
+      <p>Forgot your Calculator Stealth Mode PIN? There's now a discreet way to reset it without leaving the calculator. Tap the AC button seven times in a row and confirm it's you with your fingerprint or Vault PIN — then set a new code right away.</p>
       <p>No settings menu. No obvious reset flow. Just a quiet escape hatch that only you know about.</p>
       <div class="feature-pills">
         <span class="pill">7-tap AC trigger</span>
@@ -630,7 +767,7 @@
 <!-- CTA -->
 <section class="cta-band reveal">
   <h2 class="sh">Try it <span style="color:var(--teal)">yourself.</span></h2>
-  <p>All these features are live. Update Lockify or grab it fresh from the Play Store.</p>
+  <p>Every Lockify feature on this page is live. Update Lockify or grab it fresh from the Play Store.</p>
   <a href="https://play.google.com/store/apps/details?id=com.leo.lockify" class="btn-primary">
     <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3.18 23.76c.37.21.8.22 1.17.02l13.12-7.56-2.9-2.9-11.39 10.44zM20.07 10.3L17.35 8.74l-3.24 3.24 3.24 3.24 2.74-1.58c.78-.45.78-1.89-.02-2.34zM1.01.76C.99.84.98.93.98 1.02v21.96c0 .09.01.18.03.26l12.14-11.11L1.01.76zm15.27 8.28L3.35.47C2.98.27 2.57.29 2.2.5l11.39 10.43 2.69-2.69z"/></svg>
     Download on Play Store
@@ -653,11 +790,11 @@
     <a href="https://reddit.com/u/lockifyapp" class="ft-social-link" target="_blank" rel="noopener" aria-label="Lockify on Reddit">
       <svg viewBox="0 0 24 24"><path d="M12 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0zm5.01 4.744c.688 0 1.25.561 1.25 1.249a1.25 1.25 0 0 1-2.498.056l-2.597-.547-.8 3.747c1.824.07 3.48.632 4.674 1.488.308-.309.73-.491 1.207-.491.968 0 1.754.786 1.754 1.754 0 .716-.435 1.333-1.01 1.614a3.111 3.111 0 0 1 .042.52c0 2.694-3.13 4.87-7.004 4.87-3.874 0-7.004-2.176-7.004-4.87 0-.183.015-.366.043-.534A1.748 1.748 0 0 1 4.028 12c0-.968.786-1.754 1.754-1.754.463 0 .898.196 1.207.49 1.207-.883 2.878-1.43 4.744-1.487l.885-4.182a.342.342 0 0 1 .14-.197.35.35 0 0 1 .238-.042l2.906.617a1.214 1.214 0 0 1 1.108-.701zM9.25 12C8.561 12 8 12.562 8 13.25c0 .687.561 1.248 1.25 1.248.687 0 1.248-.561 1.248-1.249 0-.688-.561-1.249-1.249-1.249zm5.5 0c-.687 0-1.248.561-1.248 1.25 0 .687.561 1.248 1.249 1.248.688 0 1.249-.561 1.249-1.249 0-.687-.562-1.249-1.25-1.249zm-5.466 3.99a.327.327 0 0 0-.231.094.33.33 0 0 0 0 .463c.842.842 2.484.913 2.961.913.477 0 2.105-.056 2.961-.913a.361.361 0 0 0 .029-.463.33.33 0 0 0-.464 0c-.547.533-1.684.73-2.512.73-.828 0-1.979-.196-2.512-.73a.326.326 0 0 0-.232-.095z"/></svg>
     </a>
-    <a href="https://youtube.com/@lockifyapp" class="ft-social-link" target="_blank" rel="noopener" aria-label="Lockify on YouTube">
+    <a href="https://youtube.com/@lockify_vault" class="ft-social-link" target="_blank" rel="noopener" aria-label="Lockify on YouTube">
       <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
     </a>
   </div>
-  <span class="ft-copy">&copy; 2026 Lockify · Made by <a href="https://lockifylabs.com/" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Lockify Labs</a></span>
+  <span class="ft-copy">&copy; 2027 Lockify · Made by <a href="https://lockifylabs.com/" style="color:inherit;text-decoration:underline;text-underline-offset:2px">Lockify Labs</a></span>
 </footer>
 
 <script>
